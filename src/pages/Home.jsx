@@ -62,7 +62,7 @@ const Home = () => {
     };
 
     return (
-        <div className="min-h-[80vh] bg-gray-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
             <div className="w-full max-w-4xl">
                 <h1 className="text-2xl font-bold text-center mb-6">JSON to Bullet Points Converter</h1>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

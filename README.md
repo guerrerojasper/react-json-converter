@@ -1,12 +1,22 @@
-# React + Vite
+# JSON to Bullet Points Converter
+## Overview
+This is a simple React application built with Vite and Tailwind CSS that converts a JSON string into a hierarchical bullet-point list. The application features a responsive two-column layout with a textarea for JSON input and an output section displaying the JSON as nested `<ul>/<li>` elements. It includes error handling for invalid JSON and a clean, user-friendly interface.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+- **JSON Input:** Enter a JSON string in a textarea.
+- **Hierarchical Output:** Converts JSON into nested bullet points, handling both objects and arrays.
+- **Responsive Design:** Two-column layout on desktop, stacking vertically on mobile.
+- **Error Handling:** Displays error messages for invalid or empty JSON input.
+- **Styling:** Uses Tailwind CSS for a modern, clean UI with bordered, rounded cards and a primary blue button.
 
-Currently, two official plugins are available:
+## Requirements
+- Node.js (v16 or higher)
+- npm or Yarn
+- A modern web browser
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Usage
+1. Enter a valid JSON string in the textarea (e.g., `{"name": "John", "address": {"city": "New York"}, "item": ["apple", "banana"]}`).
+2. Click the "Generate" button to convert the JSON into a hierarchical bullet-point list.
+3. View the output in the right column (or below on mobile).
+4. If the JSON is invalid or empty, an error message will appear below the textarea.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
